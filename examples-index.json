@@ -1736,6 +1736,25 @@
       }
     },
     {
+      "name": "hash_before_broadcast",
+      "category": "transactions",
+      "package": "examples-transactions",
+      "source": "examples/transactions/examples/hash_before_broadcast.rs",
+      "summary": "Fill a transaction using local Anvil, sign it in Alloy, and compute its hash without broadcasting. Requires Anvil on PATH; the example starts a fresh loopback-only node.",
+      "command": "cargo run --locked -p examples-transactions --example hash_before_broadcast",
+      "runtime": {
+        "class": "local-node",
+        "network": "local-development",
+        "environment": [],
+        "arguments": [],
+        "binaries": [
+          "anvil"
+        ],
+        "hardware": [],
+        "services": []
+      }
+    },
+    {
       "name": "multi_network_signer",
       "category": "transactions",
       "package": "examples-transactions",
